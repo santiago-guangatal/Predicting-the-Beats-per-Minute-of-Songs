@@ -3,7 +3,7 @@
 ## Overview  
 This project builds a **machine learning pipeline** to predict the **tempo (BPM)** of songs using a dataset from Kaggle competition **[Predicting the Beats-per-Minute of Songs](https://www.kaggle.com/competitions/playground-series-s5e9/data)**. 
 Each track is represented by nine engineered audio features such as rhythm consistency, loudness, mood, energy, and acoustic properties.  
-The goal is to explore the relationship between **audio characteristics** and **song tempo**, and to benchmark different modeling approaches.
+The goal is to explore the relationship between **audio characteristics** and **song tempo**.
 
 ---
 
@@ -31,7 +31,7 @@ Each row represents a track with the following features:
    - Confirmed balanced target distribution (~47–206 BPM).  
 
 2. **Feature Engineering**  
-   - F-test ranking to assess feature importance.  
+   - f_statistic ranking to assess feature importance.  
    - Custom pipelines for different model families:  
      - **Histogram Gradient Boosting (HGB)**: domain flags (short/long tracks), ratios (vocal vs. instrumental), energy density.  
      - **MLP**: log transforms, quadratic terms, and pairwise feature interactions.  
@@ -56,8 +56,6 @@ Each row represents a track with the following features:
 | HistGradientBoosting| 26.45  | 0.000    |
 | MLP Regressor       | 26.58  | -0.005   |
 | **Stacked Ensemble**| **26.45** | **0.001** |
-
-Predictions clustered tightly around the mean BPM, forming a narrow band in the predicted vs. actual scatter plot.
 
 ---
 
