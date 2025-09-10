@@ -1,7 +1,7 @@
 # Predicting Beats-per-Minute (BPM) of Songs
 
 ## Overview  
-This project builds a **machine learning pipeline** to predict the **tempo (BPM)** of songs using a dataset of more than **520,000 tracks**.  
+This project builds a **machine learning pipeline** to predict the **tempo (BPM)** of songs using a dataset from Kaggle competition **[Predicting the Beats-per-Minute of Songs](https://www.kaggle.com/competitions/playground-series-s5e9/data)**. 
 Each track is represented by nine engineered audio features such as rhythm consistency, loudness, mood, energy, and acoustic properties.  
 The goal is to explore the relationship between **audio characteristics** and **song tempo**, and to benchmark different modeling approaches.
 
