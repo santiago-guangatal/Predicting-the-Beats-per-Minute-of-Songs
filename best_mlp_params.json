@@ -1,0 +1,18 @@
+{
+  "model__activation": "relu",
+  "model__alpha": 2.895927274708838e-05,
+  "model__batch_size": 512,
+  "model__early_stopping": true,
+  "model__hidden_layer_sizes": [
+    64,
+    64
+  ],
+  "model__learning_rate_init": 0.0013280517826743533,
+  "model__max_iter": 600,
+  "model__n_iter_no_change": 10,
+  "model__random_state": 42,
+  "model__shuffle": true,
+  "model__solver": "adam",
+  "model__tol": 0.0001,
+  "model__validation_fraction": 0.1
+}

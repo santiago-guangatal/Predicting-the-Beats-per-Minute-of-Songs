@@ -1,0 +1,9 @@
+{
+  "model__early_stopping": true,
+  "model__l2_regularization": 2.182813259058362e-05,
+  "model__learning_rate": 0.02797093552883377,
+  "model__max_bins": 182,
+  "model__max_iter": 1759,
+  "model__max_leaf_nodes": 12,
+  "model__min_samples_leaf": 5
+}
